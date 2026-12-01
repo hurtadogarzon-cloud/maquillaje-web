@@ -1,0 +1,49 @@
+body{
+    margin:0;
+    padding:0;
+    background:#f8f8f8;
+}
+
+.banner-img{
+    max-height:400px;
+    width:100%;
+    object-fit:contain;
+}
+
+.servicio{
+    padding:40px 20px;
+}
+
+.servicio-card{
+    max-width:900px;
+    margin:auto;
+    text-align:center;
+}
+
+.imagen-servicio{
+    margin-bottom:30px;
+}
+
+.imagen-servicio img{
+    width:100%;
+    max-width:500px;
+    border-radius:20px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.15);
+}
+
+.texto-servicio h2{
+
+    font-size:2.2rem;
+    font-weight:bold;
+    margin-bottom:20px;
+
+}
+
+.texto-servicio p{
+
+    font-size:1.1rem;
+    line-height:1.8;
+    max-width:700px;
+    margin:auto;
+
+}
