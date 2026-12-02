@@ -55,60 +55,54 @@ body{
 .instagram-float{
 
     position:fixed;
-    left:20px;
-    top:45%;
+    left:10px;
+    top:50%;
 
-    width:60px;
-    height:60px;
+    transform:translateY(-50%);
+
+    width:50px;
+    height:50px;
 
     background:#E1306C;
     color:white;
-
-    border-radius:0;
 
     display:flex;
     justify-content:center;
     align-items:center;
 
-    font-size:30px;
+    font-size:24px;
+
     text-decoration:none;
 
-    box-shadow:0 4px 12px rgba(0,0,0,.2);
-
-    z-index:9999;
-}
-
-.instagram-float:hover{
-
-    transform:scale(1.1);
+    z-index:99999;
 
 }
 
 .whatsapp-float{
 
     position:fixed;
-    right:20px;
-    bottom:20px;
 
-    width:60px;
-    height:60px;
+    right:10px;
+    bottom:15px;
+
+    width:50px;
+    height:50px;
 
     background:#25D366;
     color:white;
-
-    border-radius:0;
 
     display:flex;
     justify-content:center;
     align-items:center;
 
-    font-size:30px;
+    font-size:24px;
+
     text-decoration:none;
 
-    box-shadow:0 4px 12px rgba(0,0,0,.2);
+    z-index:99999;
 
-    z-index:9999;
 }
+
 
 .whatsapp-float:hover{
 
