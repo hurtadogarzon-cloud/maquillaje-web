@@ -31,19 +31,87 @@ body{
     box-shadow:0 10px 25px rgba(0,0,0,0.15);
 }
 
+.texto-servicio{
+    max-width:900px;
+    margin:auto;
+}
+
 .texto-servicio h2{
-
-    font-size:2.2rem;
+    text-align:center;
+    font-size:2.5rem;
     font-weight:bold;
-    margin-bottom:20px;
-
+    margin-bottom:25px;
 }
 
 .texto-servicio p{
-
-    font-size:1.1rem;
-    line-height:1.8;
-    max-width:700px;
+    text-align:justify;
+    font-size:1.2rem;
+    line-height:2;
+    color:#555;
+    max-width:450px;
     margin:auto;
+}
+
+.instagram-float{
+
+    position:fixed;
+    left:20px;
+    top:45%;
+
+    width:60px;
+    height:60px;
+
+    background:#E1306C;
+    color:white;
+
+    border-radius:0;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    font-size:30px;
+    text-decoration:none;
+
+    box-shadow:0 4px 12px rgba(0,0,0,.2);
+
+    z-index:9999;
+}
+
+.instagram-float:hover{
+
+    transform:scale(1.1);
+
+}
+
+.whatsapp-float{
+
+    position:fixed;
+    right:20px;
+    bottom:20px;
+
+    width:60px;
+    height:60px;
+
+    background:#25D366;
+    color:white;
+
+    border-radius:0;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    font-size:30px;
+    text-decoration:none;
+
+    box-shadow:0 4px 12px rgba(0,0,0,.2);
+
+    z-index:9999;
+}
+
+.whatsapp-float:hover{
+
+    transform:scale(1.1);
 
 }
