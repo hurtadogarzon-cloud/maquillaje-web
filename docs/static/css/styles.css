@@ -52,60 +52,52 @@ body{
     margin:auto;
 }
 
-.instagram-float{
 
-    position:fixed;
-    left:10px;
-    top:50%;
-
-    transform:translateY(-50%);
-
-    width:50px;
-    height:50px;
-
-    background:#E1306C;
-    color:white;
-
-    display:flex;
-    justify-content:center;
-    align-items:center;
-
-    font-size:24px;
-
-    text-decoration:none;
-
-    z-index:99999;
-
-}
-
+.instagram-float,
+.tiktok-float,
 .whatsapp-float{
 
     position:fixed;
 
-    right:10px;
-    bottom:15px;
+    left:15px;
 
-    width:50px;
-    height:50px;
+    width:48px;     /* antes 52px */
+    height:48px;    /* antes 52px */
 
-    background:#25D366;
-    color:white;
+    background:white;
+
+    border-radius:6px; /* antes 8px */
 
     display:flex;
     justify-content:center;
     align-items:center;
 
-    font-size:24px;
-
-    text-decoration:none;
+    box-shadow:0 1px 4px rgba(0,0,0,.08); /* sombra más sutil */
 
     z-index:99999;
 
+    transition:.3s;
 }
 
-
-.whatsapp-float:hover{
-
-    transform:scale(1.1);
-
+.instagram-float{
+    top:38%;
 }
+
+.tiktok-float{
+    top:45%;
+}
+
+.whatsapp-float{
+    top:52%;
+}
+
+.instagram-float img,
+.tiktok-float img,
+.whatsapp-float img{
+
+    width:40px;   /* antes 38px */
+    height:40px;
+
+    object-fit:contain;
+}
+
